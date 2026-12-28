@@ -1,0 +1,22 @@
+{
+  "threshold": 2.0,
+  "highest_price": 12842.43,
+  "history": [
+    {
+      "ts_ist": "2026-12-28 06:08:03 IST",
+      "ts_iso": "2026-12-28T00:38:03.465212+00:00",
+      "price_pre_g": 12842.43,
+      "price_total_g": 13227.7,
+      "quantity": 1.0,
+      "flagged": false
+    }
+  ],
+  "alert_active": false,
+  "last_alert": null,
+  "last_error_email_ts": null,
+  "last_run_ts": "2026-12-28T00:38:03.465212+00:00",
+  "last_success_ts": "2026-12-28T00:38:03.465212+00:00",
+  "last_price_pre_g": 12842.43,
+  "last_error": null,
+  "anomaly_count": 0
+}

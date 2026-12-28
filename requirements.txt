@@ -1,0 +1,3 @@
+# Chrome-TLS HTTP client — impersonates a real browser so Akamai Bot Manager
+# (which blocks curl/headless-Chrome TLS with HTTP 403) returns the live quote.
+curl_cffi>=0.7.0
