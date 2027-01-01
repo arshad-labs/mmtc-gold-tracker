@@ -129,14 +129,22 @@
       "price_total_g": 13136.12,
       "quantity": 1.0,
       "flagged": false
+    },
+    {
+      "ts_ist": "2027-01-01 22:03:14 IST",
+      "ts_iso": "2027-01-01T16:33:14.481038+00:00",
+      "price_pre_g": 12782.8,
+      "price_total_g": 13166.28,
+      "quantity": 1.0,
+      "flagged": false
     }
   ],
   "alert_active": false,
   "last_alert": null,
   "last_error_email_ts": null,
-  "last_run_ts": "2027-01-01T08:02:00.484119+00:00",
-  "last_success_ts": "2027-01-01T08:02:00.484119+00:00",
-  "last_price_pre_g": 12753.51,
+  "last_run_ts": "2027-01-01T16:33:14.481038+00:00",
+  "last_success_ts": "2027-01-01T16:33:14.481038+00:00",
+  "last_price_pre_g": 12782.8,
   "last_error": null,
   "anomaly_count": 0
 }
